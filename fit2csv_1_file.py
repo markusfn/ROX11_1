@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """
-fit2csv.py - Wandelt .fit-Dateien (z. B. Sigma ROX 11.1) in lesbare CSV-Dateien um.
+fit2csv_1_file.py - Wandelt .fit-Dateien (z. B. Sigma ROX 11.1) in lesbare CSV-Dateien um.
 
 Installation (einmalig):
     pip install fitdecode
 
 Aufruf:
-    python fit2csv.py fahrt.fit                 # eine Datei
-    python fit2csv.py ordner_mit_fit_dateien/   # alle .fit-Dateien eines Ordners
-    python fit2csv.py fahrt.fit --international # Komma als Trenner, Punkt als Dezimalzeichen
-    python fit2csv.py fahrt.fit --nur-gpx       # nur den Track als GPX
-    python fit2csv.py fahrt.fit --kein-gpx      # nur die CSV-Dateien
+    python fit2csv_1_file.py fahrt.fit                 # eine Datei
+    python fit2csv_1_file.py ordner_mit_fit_dateien/   # alle .fit-Dateien eines Ordners
+    python fit2csv_1_file.py fahrt.fit --international # Komma als Trenner, Punkt als Dezimalzeichen
+    python fit2csv_1_file.py fahrt.fit --nur-gpx       # nur den Track als GPX
+    python fit2csv_1_file.py fahrt.fit --kein-gpx      # nur die CSV-Dateien
 
 Pro .fit-Datei entstehen:
     <name>_records.csv  - die Messpunkte (meist 1 pro Sekunde): Zeit, GPS, Höhe, Tempo, Puls, ...
